@@ -19,3 +19,7 @@ build/
 bin/
 Debug/
 Release/
+
+# Generic Executables
+a.out
+main
