@@ -1,1 +1,21 @@
 *.DS_Store
+
+# Windows
+*.exe
+*.dll
+*.lib
+*.pdb
+
+# Linux
+*.o
+*.so
+*.a
+
+# macOS
+*.dylib
+
+# Generic
+build/
+bin/
+Debug/
+Release/
